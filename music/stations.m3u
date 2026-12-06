@@ -1,0 +1,57 @@
+#EXTM3U
+# Music-section playlist (relative .strm paths). FM then AM.
+
+#EXTINF:-1,88.5 WXPN
+88.5 WXPN.strm
+#EXTINF:-1,89.5 WSOU
+89.5 WSOU.strm
+#EXTINF:-1,89.7 WGLS Rowan Radio
+89.7 WGLS Rowan Radio.strm
+#EXTINF:-1,89.7 WRDV
+89.7 WRDV.strm
+#EXTINF:-1,90.1 WRTI Classical
+90.1 WRTI Classical.strm
+#EXTINF:-1,90.1 WRTI Jazz
+90.1 WRTI Jazz.strm
+#EXTINF:-1,90.5 The Night
+90.5 The Night.strm
+#EXTINF:-1,92.5 XTU
+92.5 XTU.strm
+#EXTINF:-1,93.3 WMMR
+93.3 WMMR.strm
+#EXTINF:-1,94.1 WIP
+94.1 WIP.strm
+#EXTINF:-1,95.7 BEN FM
+95.7 BEN FM.strm
+#EXTINF:-1,96.5 US
+96.5 US.strm
+#EXTINF:-1,97.5 The Fanatic
+97.5 The Fanatic.strm
+#EXTINF:-1,98.1 BIG WOGL
+98.1 BIG WOGL.strm
+#EXTINF:-1,98.9 Power 99
+98.9 Power 99.strm
+#EXTINF:-1,99.5 WVCW VCY America
+99.5 WVCW VCY America.strm
+#EXTINF:-1,100.3 WRNB
+100.3 WRNB.strm
+#EXTINF:-1,100.7 WZXL
+100.7 WZXL.strm
+#EXTINF:-1,101.1 B101
+101.1 B101.strm
+#EXTINF:-1,102.9 WMGK
+102.9 WMGK.strm
+#EXTINF:-1,104.5 ALT
+104.5 ALT.strm
+#EXTINF:-1,105.3 WDAS-FM
+105.3 WDAS-FM.strm
+#EXTINF:-1,106.1 Rumba
+106.1 Rumba.strm
+#EXTINF:-1,106.9 K-LOVE
+106.9 K-LOVE.strm
+#EXTINF:-1,107.9 WPPZ Praise
+107.9 WPPZ Praise.strm
+#EXTINF:-1,AM 1060 KYW Newsradio
+AM 1060 KYW Newsradio.strm
+#EXTINF:-1,AM 1210 WPHT
+AM 1210 WPHT.strm

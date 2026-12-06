@@ -105,6 +105,8 @@ The same stations are also available as individual `.strm` files (with matching 
 
 `https://vpellicone-wq.github.io/kodi-radio/music/`
 
+The Music-section file list can also use `music/stations.m3u`, a playlist of the same stations with clean titles (no file extension) in that frequency order. On the Fire TV Cube, the Altus Radio widget and the Music source point at a local copy of this playlist (`/storage/emulated/0/Kodi/radio/philly-radio.m3u`) so each station appears once, with its logo from a sidecar `.tbn` next to the `.strm` file.
+
 In Kodi go to **Music → Files → Add music…**, enter that URL, and name the source **Philly Radio**.
 
 On the Fire TV Cube, a local copy of the `.strm` files plus same-basename `.tbn` logos also lives at `/storage/emulated/0/Kodi/radio/` so the Altus Radio widget can show real station art (Kodi 22 skips sidecar thumbs on HTTPS internet streams).
