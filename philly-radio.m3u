@@ -1,28 +1,72 @@
 #EXTM3U
 # Philadelphia-market radio for Kodi PVR IPTV Simple Client
-# Streams verified 2026-12-06. Use the stable redirect URLs below (not session-id hosts).
+# Streams verified 2026-12-06 (America/New_York). Use the stable redirect URLs below (not session-id hosts).
+# tvg-logo URLs are official station logos hosted on this repo (512px PNG, updated 2026-12-06).
 
-#EXTINF:-1 tvg-id="KYW" tvg-name="KYW Newsradio 1060 AM" tvg-logo="https://worldradiomap.com/us-pa/images/kyw.gif" group-title="News & Sports" radio="true",KYW Newsradio 1060 AM
+# News & Sports
+#EXTINF:-1 tvg-id="KYW" tvg-name="KYW Newsradio 1060 AM" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/KYW%20Newsradio%201060%20AM.png" group-title="News & Sports" radio="true",KYW Newsradio 1060 AM
 https://live.amperwave.net/direct/audacy-kywamaac-imc
-#EXTINF:-1 tvg-id="WPHT" tvg-name="WPHT 1210 AM" tvg-logo="https://worldradiomap.com/us-pa/images/wpht.gif" group-title="News & Sports" radio="true",WPHT 1210 AM
+#EXTINF:-1 tvg-id="WPHT" tvg-name="WPHT 1210 AM" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/WPHT%201210%20AM.png" group-title="News & Sports" radio="true",WPHT 1210 AM
 https://live.amperwave.net/direct/audacy-wphtamaac-imc
-#EXTINF:-1 tvg-id="WIP" tvg-name="94.1 WIP" tvg-logo="https://worldradiomap.com/us-pa/images/wip.gif" group-title="News & Sports" radio="true",94.1 WIP
+#EXTINF:-1 tvg-id="WIP" tvg-name="94.1 WIP" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/94.1%20WIP.png" group-title="News & Sports" radio="true",94.1 WIP
 https://live.amperwave.net/direct/audacy-wipfmaac-imc
-#EXTINF:-1 tvg-id="WPEN" tvg-name="97.5 The Fanatic" tvg-logo="https://975thefanatic.com/uploads/2021/06/cropped-WPEN_1x1.jpg" group-title="News & Sports" radio="true",97.5 The Fanatic
+#EXTINF:-1 tvg-id="WPEN" tvg-name="97.5 The Fanatic" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/97.5%20The%20Fanatic.png" group-title="News & Sports" radio="true",97.5 The Fanatic
 https://playerservices.streamtheworld.com/api/livestream-redirect/WPENFMAACIHR.aac
-#EXTINF:-1 tvg-id="WMMR" tvg-name="93.3 WMMR" tvg-logo="https://wmmr.com/uploads/2021/06/cropped-WMMR_1x1.jpg" group-title="Rock & Alternative" radio="true",93.3 WMMR
+
+# Rock & Alternative
+#EXTINF:-1 tvg-id="WMMR" tvg-name="93.3 WMMR" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/93.3%20WMMR.png" group-title="Rock & Alternative" radio="true",93.3 WMMR
 https://playerservices.streamtheworld.com/api/livestream-redirect/WMMRFMAACIHR.aac
-#EXTINF:-1 tvg-id="WMGK" tvg-name="102.9 WMGK" tvg-logo="https://wmgk.com/uploads/2021/06/cropped-WMGK_1x1.jpg" group-title="Rock & Alternative" radio="true",102.9 WMGK
+#EXTINF:-1 tvg-id="WZXL" tvg-name="100.7 WZXL" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/100.7%20WZXL.png" group-title="Rock & Alternative" radio="true",100.7 WZXL
+https://stream.revma.ihrhls.com/zc10004
+#EXTINF:-1 tvg-id="WMGK" tvg-name="102.9 WMGK" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/102.9%20WMGK.png" group-title="Rock & Alternative" radio="true",102.9 WMGK
 https://playerservices.streamtheworld.com/api/livestream-redirect/WMGKFMAACIHR.aac
-#EXTINF:-1 tvg-id="WRFF" tvg-name="Alt 104.5" tvg-logo="https://i.iheart.com/v3/re/assets.brands/652d510ffe2a4df3b6e7c96b?ops=gravity(%22center%22),contain(200,200),quality(80),format(%22png%22)" group-title="Rock & Alternative" radio="true",Alt 104.5
+#EXTINF:-1 tvg-id="WRFF" tvg-name="Alt 104.5" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/Alt%20104.5.png" group-title="Rock & Alternative" radio="true",Alt 104.5
 https://stream.revma.ihrhls.com/zc3401
-#EXTINF:-1 tvg-id="WXTU" tvg-name="92.5 XTU" tvg-logo="https://925xtu.com/uploads/2021/06/cropped-WXTU_1x1.jpg" group-title="Pop, Hip-Hop, R&B & Country" radio="true",92.5 XTU
+
+# Pop, Hip-Hop, R&B & Country
+#EXTINF:-1 tvg-id="WXTU" tvg-name="92.5 XTU" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/92.5%20XTU.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",92.5 XTU
 https://playerservices.streamtheworld.com/api/livestream-redirect/WXTUFMAACIHR.aac
-#EXTINF:-1 tvg-id="WBEN-FM" tvg-name="95.7 BEN FM" tvg-logo="https://957benfm.com/uploads/2021/06/cropped-WBEN_1x1.jpg" group-title="Pop, Hip-Hop, R&B & Country" radio="true",95.7 BEN FM
+#EXTINF:-1 tvg-id="WBEN-FM" tvg-name="95.7 BEN FM" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/95.7%20BEN%20FM.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",95.7 BEN FM
 https://playerservices.streamtheworld.com/api/livestream-redirect/WBENFMAACIHR.aac
-#EXTINF:-1 tvg-id="WCUS" tvg-name="US 96.5" tvg-logo="https://worldradiomap.com/us-pa/images/wcus.gif" group-title="Pop, Hip-Hop, R&B & Country" radio="true",US 96.5
+#EXTINF:-1 tvg-id="WCUS" tvg-name="US 96.5" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/US%2096.5.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",US 96.5
 https://live.amperwave.net/direct/audacy-wcusfmaac-imc
-#EXTINF:-1 tvg-id="WBEB" tvg-name="B101 101.1" tvg-logo="https://worldradiomap.com/us-pa/images/wbeb.gif" group-title="Pop, Hip-Hop, R&B & Country" radio="true",B101 101.1
+#EXTINF:-1 tvg-id="WUSL" tvg-name="98.9 Power 99" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/98.9%20Power%2099.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",98.9 Power 99
+https://stream.revma.ihrhls.com/zc2009
+#EXTINF:-1 tvg-id="WRNB" tvg-name="100.3 WRNB" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/100.3%20WRNB.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",100.3 WRNB
+https://playerservices.streamtheworld.com/api/livestream-redirect/WRNBFMAAC.aac
+#EXTINF:-1 tvg-id="WBEB" tvg-name="B101 101.1" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/B101%20101.1.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",B101 101.1
 https://live.amperwave.net/direct/audacy-wbebfmaac-imc
-#EXTINF:-1 tvg-id="WDAS-FM" tvg-name="105.3 WDAS-FM" tvg-logo="https://i.iheart.com/v3/re/assets.brands/63692ea3314f77f48e3b1e27?ops=gravity(%22center%22),contain(200,200),quality(80),format(%22png%22)" group-title="Pop, Hip-Hop, R&B & Country" radio="true",105.3 WDAS-FM
+#EXTINF:-1 tvg-id="WDAS-FM" tvg-name="105.3 WDAS-FM" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/105.3%20WDAS-FM.png" group-title="Pop, Hip-Hop, R&B & Country" radio="true",105.3 WDAS-FM
 https://stream.revma.ihrhls.com/zc1993
+
+# Classic Hits
+#EXTINF:-1 tvg-id="WOGL" tvg-name="BIG 98.1 WOGL" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/BIG%2098.1%20WOGL.png" group-title="Classic Hits" radio="true",BIG 98.1 WOGL
+https://live.amperwave.net/direct/audacy-woglfmaac-imc
+
+# Spanish & Tropical
+#EXTINF:-1 tvg-id="WUMR" tvg-name="Rumba 106.1" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/Rumba%20106.1.png" group-title="Spanish & Tropical" radio="true",Rumba 106.1
+https://stream.revma.ihrhls.com/zc2001
+
+# Public & College
+#EXTINF:-1 tvg-id="WXPN" tvg-name="88.5 WXPN" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/88.5%20WXPN.png" group-title="Public & College" radio="true",88.5 WXPN
+https://wxpn.xpn.org/xpnmp3hi
+#EXTINF:-1 tvg-id="WSOU" tvg-name="89.5 WSOU" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/89.5%20WSOU.png" group-title="Public & College" radio="true",89.5 WSOU
+https://stream.surfernetwork.com/1fvoynxxaqduv
+#EXTINF:-1 tvg-id="WGLS" tvg-name="89.7 WGLS Rowan Radio" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/89.7%20WGLS%20Rowan%20Radio.png" group-title="Public & College" radio="true",89.7 WGLS Rowan Radio
+https://wgls.broadcasttool.stream/wgls
+#EXTINF:-1 tvg-id="WRDV" tvg-name="89.7 WRDV" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/89.7%20WRDV.png" group-title="Public & College" radio="true",89.7 WRDV
+https://buxmont.streamguys1.com/Live
+#EXTINF:-1 tvg-id="WRTI-Classical" tvg-name="90.1 WRTI Classical" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/90.1%20WRTI%20Classical.png" group-title="Public & College" radio="true",90.1 WRTI Classical
+https://wrti-live.streamguys1.com/classical-mp3
+#EXTINF:-1 tvg-id="WRTI-Jazz" tvg-name="90.1 WRTI Jazz" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/90.1%20WRTI%20Jazz.png" group-title="Public & College" radio="true",90.1 WRTI Jazz
+https://wrti-live.streamguys1.com/jazz-mp3
+#EXTINF:-1 tvg-id="WBJB" tvg-name="90.5 The Night" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/90.5%20The%20Night.png" group-title="Public & College" radio="true",90.5 The Night
+https://ice.wbjb.net/905-MP3-High
+
+# Christian & Gospel
+#EXTINF:-1 tvg-id="WVCW" tvg-name="99.5 WVCW VCY America" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/99.5%20WVCW%20VCY%20America.png" group-title="Christian & Gospel" radio="true",99.5 WVCW VCY America
+https://playerservices.streamtheworld.com/api/livestream-redirect/WVCYFMAAC.aac
+#EXTINF:-1 tvg-id="WKVP" tvg-name="106.9 K-LOVE" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/106.9%20K-LOVE.png" group-title="Christian & Gospel" radio="true",106.9 K-LOVE
+https://maestro.emfcdn.com/stream_for/k-love/web/aac
+#EXTINF:-1 tvg-id="WPPZ" tvg-name="107.9 WPPZ Praise" tvg-logo="https://vpellicone-wq.github.io/kodi-radio/music/107.9%20WPPZ%20Praise.png" group-title="Christian & Gospel" radio="true",107.9 WPPZ Praise
+https://playerservices.streamtheworld.com/api/livestream-redirect/WPPZFMAAC.aac
