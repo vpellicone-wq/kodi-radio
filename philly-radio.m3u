@@ -1,0 +1,28 @@
+#EXTM3U
+# Philadelphia-market radio for Kodi PVR IPTV Simple Client
+# Streams verified 2026-12-06. Use the stable redirect URLs below (not session-id hosts).
+
+#EXTINF:-1 tvg-id="KYW" tvg-name="KYW Newsradio 1060 AM" tvg-logo="https://worldradiomap.com/us-pa/images/kyw.gif" group-title="News & Sports" radio="true",KYW Newsradio 1060 AM
+https://live.amperwave.net/direct/audacy-kywamaac-imc
+#EXTINF:-1 tvg-id="WPHT" tvg-name="WPHT 1210 AM" tvg-logo="https://worldradiomap.com/us-pa/images/wpht.gif" group-title="News & Sports" radio="true",WPHT 1210 AM
+https://live.amperwave.net/direct/audacy-wphtamaac-imc
+#EXTINF:-1 tvg-id="WIP" tvg-name="94.1 WIP" tvg-logo="https://worldradiomap.com/us-pa/images/wip.gif" group-title="News & Sports" radio="true",94.1 WIP
+https://live.amperwave.net/direct/audacy-wipfmaac-imc
+#EXTINF:-1 tvg-id="WPEN" tvg-name="97.5 The Fanatic" tvg-logo="https://975thefanatic.com/uploads/2021/06/cropped-WPEN_1x1.jpg" group-title="News & Sports" radio="true",97.5 The Fanatic
+https://playerservices.streamtheworld.com/api/livestream-redirect/WPENFMAACIHR.aac
+#EXTINF:-1 tvg-id="WMMR" tvg-name="93.3 WMMR" tvg-logo="https://wmmr.com/uploads/2021/06/cropped-WMMR_1x1.jpg" group-title="Rock & Alternative" radio="true",93.3 WMMR
+https://playerservices.streamtheworld.com/api/livestream-redirect/WMMRFMAACIHR.aac
+#EXTINF:-1 tvg-id="WMGK" tvg-name="102.9 WMGK" tvg-logo="https://wmgk.com/uploads/2021/06/cropped-WMGK_1x1.jpg" group-title="Rock & Alternative" radio="true",102.9 WMGK
+https://playerservices.streamtheworld.com/api/livestream-redirect/WMGKFMAACIHR.aac
+#EXTINF:-1 tvg-id="WRFF" tvg-name="Alt 104.5" tvg-logo="https://i.iheart.com/v3/re/assets.brands/652d510ffe2a4df3b6e7c96b?ops=gravity(%22center%22),contain(200,200),quality(80),format(%22png%22)" group-title="Rock & Alternative" radio="true",Alt 104.5
+https://stream.revma.ihrhls.com/zc3401
+#EXTINF:-1 tvg-id="WXTU" tvg-name="92.5 XTU" tvg-logo="https://925xtu.com/uploads/2021/06/cropped-WXTU_1x1.jpg" group-title="Pop, Hip-Hop, R&B & Country" radio="true",92.5 XTU
+https://playerservices.streamtheworld.com/api/livestream-redirect/WXTUFMAACIHR.aac
+#EXTINF:-1 tvg-id="WBEN-FM" tvg-name="95.7 BEN FM" tvg-logo="https://957benfm.com/uploads/2021/06/cropped-WBEN_1x1.jpg" group-title="Pop, Hip-Hop, R&B & Country" radio="true",95.7 BEN FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/WBENFMAACIHR.aac
+#EXTINF:-1 tvg-id="WCUS" tvg-name="US 96.5" tvg-logo="https://worldradiomap.com/us-pa/images/wcus.gif" group-title="Pop, Hip-Hop, R&B & Country" radio="true",US 96.5
+https://live.amperwave.net/direct/audacy-wcusfmaac-imc
+#EXTINF:-1 tvg-id="WBEB" tvg-name="B101 101.1" tvg-logo="https://worldradiomap.com/us-pa/images/wbeb.gif" group-title="Pop, Hip-Hop, R&B & Country" radio="true",B101 101.1
+https://live.amperwave.net/direct/audacy-wbebfmaac-imc
+#EXTINF:-1 tvg-id="WDAS-FM" tvg-name="105.3 WDAS-FM" tvg-logo="https://i.iheart.com/v3/re/assets.brands/63692ea3314f77f48e3b1e27?ops=gravity(%22center%22),contain(200,200),quality(80),format(%22png%22)" group-title="Pop, Hip-Hop, R&B & Country" radio="true",105.3 WDAS-FM
+https://stream.revma.ihrhls.com/zc1993
