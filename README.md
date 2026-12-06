@@ -56,3 +56,13 @@ To test the file on this machine before publishing, you can instead set Location
 Commercial streams (Audacy Amperwave, Beasley/Triton StreamTheWorld, iHeart Revma) use stable redirect URLs. Do not paste the temporary `prod-…amperwave.net` or `NNNNN.live.streamtheworld.com` hosts from a redirect into the playlist; those change.
 
 If a station goes silent later, the owner may have rotated the mount. Re-check the station site or World Radio Map, and confirm with `curl` / `ffprobe` before replacing a URL.
+
+## Music source (Kodi Music > Files)
+
+The same 12 stations are also available as individual `.strm` files for Kodi's Music section:
+
+`https://vpellicone-wq.github.io/kodi-radio/music/`
+
+In Kodi go to **Music → Files → Add music…**, enter that URL, and name the source **Philly Radio**.
+The IPTV playlist at the raw GitHub URL above is unchanged.
+
