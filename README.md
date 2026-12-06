@@ -4,14 +4,16 @@ An M3U playlist of Vincent’s local Philadelphia-market stations, for [PVR IPTV
 
 Load the playlist from the GitHub raw URL, or use the Music-section `.strm` files (with matching `.png` logos) from GitHub Pages.
 
+In the Music folder, the Radio widget, and the M3U (`tvg-chno` 1–27), stations are listed by frequency: FM ascending from 88.5 to 107.9, then AM ascending (1060, 1210). Filenames start with the frequency (or `AM ` for the AM stations) so Kodi’s natural/alphanumeric sort keeps that order. No zero-padding is used.
+
 ## Stations
 
 ### News & Sports
 
 | Station | Frequency | Call sign | Format |
 | --- | --- | --- | --- |
-| KYW Newsradio 1060 AM | 1060 AM (also 103.9 FM) | KYW | All-news |
-| WPHT 1210 AM | 1210 AM | WPHT | Talk |
+| AM 1060 KYW Newsradio | 1060 AM (also 103.9 FM) | KYW | All-news |
+| AM 1210 WPHT | 1210 AM | WPHT | Talk |
 | 94.1 WIP | 94.1 FM | WIP-FM | Sports talk |
 | 97.5 The Fanatic | 97.5 FM | WPEN | Sports talk |
 
@@ -22,7 +24,7 @@ Load the playlist from the GitHub raw URL, or use the Music-section `.strm` file
 | 93.3 WMMR | 93.3 FM | WMMR | Rock |
 | 100.7 WZXL | 100.7 FM | WZXL | Mainstream rock (Wildwood / South Jersey) |
 | 102.9 WMGK | 102.9 FM | WMGK | Classic rock |
-| Alt 104.5 | 104.5 FM | WRFF | Alternative |
+| 104.5 ALT | 104.5 FM | WRFF | Alternative |
 
 ### Pop, Hip-Hop, R&B & Country
 
@@ -30,23 +32,23 @@ Load the playlist from the GitHub raw URL, or use the Music-section `.strm` file
 | --- | --- | --- | --- |
 | 92.5 XTU | 92.5 FM | WXTU | Country |
 | 95.7 BEN FM | 95.7 FM | WBEN-FM | Adult hits |
-| US 96.5 | 96.5 FM | WCUS | Country |
+| 96.5 US | 96.5 FM | WCUS | Country |
 | 98.9 Power 99 | 98.9 FM | WUSL | Rhythmic CHR |
 | 100.3 WRNB | 100.3 FM | WRNB | Urban adult contemporary |
-| B101 101.1 | 101.1 FM | WBEB | Adult contemporary |
+| 101.1 B101 | 101.1 FM | WBEB | Adult contemporary |
 | 105.3 WDAS-FM | 105.3 FM | WDAS-FM | Urban adult contemporary |
 
 ### Classic Hits
 
 | Station | Frequency | Call sign | Format |
 | --- | --- | --- | --- |
-| BIG 98.1 WOGL | 98.1 FM | WOGL | Classic hits |
+| 98.1 BIG WOGL | 98.1 FM | WOGL | Classic hits |
 
 ### Spanish & Tropical
 
 | Station | Frequency | Call sign | Format |
 | --- | --- | --- | --- |
-| Rumba 106.1 | 106.1 FM | WUMR | Spanish CHR |
+| 106.1 Rumba | 106.1 FM | WUMR | Spanish CHR |
 
 ### Public & College
 
